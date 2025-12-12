@@ -1,0 +1,3 @@
+# Requirements for py_module_2 project
+# No external packages required - using only Python standard library
+# json, os modules are built-in
